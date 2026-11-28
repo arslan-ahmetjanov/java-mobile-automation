@@ -25,10 +25,10 @@ jobs:
           # Тот же JDK, что и в сборке: source/target 1.8 задаётся в pom.xml.
           java-version: '17'
 
-      - uses: github/codeql-action/init@v3
+      - uses: github/codeql-action/init@v4
         with:
           languages: java-kotlin
 
-      - uses: github/codeql-action/autobuild@v3
+      - uses: github/codeql-action/autobuild@v4
 
-      - uses: github/codeql-action/analyze@v3
+      - uses: github/codeql-action/analyze@v4
